@@ -1,0 +1,15 @@
+{
+  "total_tickets": 29,
+  "replied": 17,
+  "escalated": 12,
+  "duplicates_skipped": 0,
+  "avg_risk_score": 1.31,
+  "high_confidence": 16,
+  "medium_confidence": 6,
+  "low_confidence": 7,
+  "validation_failures": 0,
+  "surge_topics_detected": 0,
+  "groq_calls": 0,
+  "gemini_calls": 0,
+  "output_path": "support_tickets/output.csv"
+}

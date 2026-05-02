@@ -1,0 +1,8 @@
+groq
+google-generativeai
+pandas
+chromadb
+sentence-transformers
+rank-bm25
+scikit-learn
+tqdm
